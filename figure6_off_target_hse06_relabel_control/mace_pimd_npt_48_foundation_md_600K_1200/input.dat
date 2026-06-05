@@ -1,0 +1,56 @@
+<method>
+PIMD
+
+<ensemble>
+NPT
+
+<bath_type>
+MNHC
+
+<npt_type>
+PPHEX
+
+<box_anis>
+OFF
+
+<temperature>
+600.0
+
+<ipotential>
+MACE
+
+<dt>
+1.0
+
+<nstep>
+130000
+
+<nbead>
+1
+
+<iboundary>
+ANGSTROM
+9.1996746063 0.0 0.0
+0.0 9.1996746063 0.0
+0.0 0.0 5.9184269905
+
+<corrections>
+0 0
+
+<mace_infer_options_file>
+mace_infer_options.yaml
+
+<iprint_rdf>
+100
+
+<iprint_trj>
+100
+
+<iprint_xsf_mace>
+100
+
+<dir_train_mace>
+"sampling"
+
+<istep_train_mace>
+99999999

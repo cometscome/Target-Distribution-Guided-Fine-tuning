@@ -1,0 +1,10 @@
+2026-05-15 20:06:02 step 0: training started
+mace_train_options_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_train_options.yaml
+python=/home/nagai/pimd_mace/.venv-mace-test/bin/python
+training_device=cuda
+train_gpus_per_node=1
+visible_cuda_device_count=1
+mace_infer_options_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_infer_options.yaml
+foundation_model=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_mp_0_small.model
+active_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_mp_0_small.model
+step 0: too few frames for finetuning (nframes=1); skip update.

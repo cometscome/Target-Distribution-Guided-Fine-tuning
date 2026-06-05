@@ -1,0 +1,27 @@
+LHFCALC  = .TRUE.
+GGA      = PE
+AEXX     = 0.25
+HFSCREEN = 0.2
+
+ALGO     = Damped
+TIME     = 0.4
+PRECFOCK = Fast
+
+EDIFF = 1.0E-04
+ENCUT = 520.0
+IBRION = -1
+ISIF = 2
+ISMEAR = 0
+ISPIN = 1
+ISYM = 0
+LASPH = True
+LMAXMIX = 4
+LORBIT = 11
+LREAL = Auto
+LWAVE = False
+LCHARG = False
+NELM = 100
+NSW = 0
+PREC = Normal
+SIGMA = 0.05
+KPAR = 1

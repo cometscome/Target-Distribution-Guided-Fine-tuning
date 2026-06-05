@@ -1,0 +1,7 @@
+label,dir,natoms,nframes,nsamples,mean_A,std_A,mean_se_A,w1_to_hse06_ref_A,w1_to_r2scan_ref_A
+Foundation MACE MD,figure3_nearest_tio/mace_pimd_nvt_0,216,500,36000,1.87105270,0.03493120,0.00044552,0.05375074,0.03815750
+PBE-adapted MACE MD,figure3_nearest_tio/mace_pimd_nvt_48_trainednpt300K_240th,48,500,8000,1.82421760,0.03795959,0.00063329,0.00692535,0.00868406
+r2SCAN-adapted MACE MD,figure3_nearest_tio/mace_pimd_nvt_48_r2scan_trainednpt300K_240th,48,500,8000,1.83316301,0.03758718,0.00069256,0.01586107,0.00080591
+HSE06-adapted MACE MD,figure3_nearest_tio/mace_pimd_nvt_hse06_48_trainednpt300K_240th,48,500,8000,1.81778741,0.03845036,0.00069813,0.00088329,0.01510780
+HSE06 SLHMC accepted,figure3_nearest_tio/vasp6_slhmc_mace_fixed_hse06_32length,48,600,9600,1.81730196,0.03871814,0.00072115,0.00000000,0.01559325
+r2SCAN SLHMC accepted,figure3_nearest_tio/vasp6_slhmc_mace_fixed_r2scan_32length_2,48,600,9600,1.83289521,0.03679457,0.00054178,0.01559325,0.00000000

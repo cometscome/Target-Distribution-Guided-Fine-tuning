@@ -1,0 +1,24 @@
+mace_libtorch_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.runtime
+mace_libtorch_device=cuda
+mace_libtorch_device_id=0
+mace_libtorch_device_assignment=fixed
+mace_libtorch_gpus_per_node=1
+mace_libtorch_r_max=-1.0
+2026-05-15 20:05:58 libtorch export skipped (up-to-date)
+mace_libtorch_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.runtime
+mace_libtorch_device=cuda
+mace_libtorch_device_id=0
+mace_libtorch_device_assignment=fixed
+mace_libtorch_gpus_per_node=1
+mace_libtorch_r_max=-1.0
+2026-05-15 20:06:03 libtorch export skipped (up-to-date)
+mace_libtorch_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_foundation_md_600K_1200/mace_libtorch.runtime
+mace_libtorch_device=cuda
+mace_libtorch_device_id=0
+mace_libtorch_device_assignment=fixed
+mace_libtorch_gpus_per_node=1
+mace_libtorch_r_max=-1.0
+2026-05-15 20:06:03 libtorch export skipped (up-to-date)

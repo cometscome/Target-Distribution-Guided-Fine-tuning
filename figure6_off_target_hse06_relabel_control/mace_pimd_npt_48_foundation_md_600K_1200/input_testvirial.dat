@@ -1,0 +1,17 @@
+<method>
+TESTVIRIAL
+
+<fdiff>
+1.d-4
+
+<ipotential>
+MACE
+
+<iboundary>
+ANGSTROM
+9.1996746063 0.0 0.0
+0.0 9.1996746063 0.0
+0.0 0.0 5.9184269905
+
+<mace_infer_options_file>
+mace_infer_options.yaml

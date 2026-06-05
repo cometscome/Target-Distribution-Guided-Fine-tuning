@@ -1,0 +1,5 @@
+mace:
+  model: mace_mp_0_small.model
+  device: cuda
+  default_dtype: float64
+  batch_size: 8

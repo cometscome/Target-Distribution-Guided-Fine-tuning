@@ -1,0 +1,10 @@
+pair,dataset,dir,peak_r_A,peak_g,peak_r_se_A,coordination_mean,coordination_se
+TiTi,HSE06 SLHMC accepted,vasp6_slhmc_mace_fixed_hse06_32length,3.58404040,7.15070000,0.02651979,NaN,NaN
+TiTi,PBE-adapted MACE MD,mace_pimd_nvt_48_trainednpt300K_240th,3.58050847,5.12630000,0.02219009,NaN,NaN
+TiTi,HSE06-adapted MACE MD,mace_pimd_nvt_hse06_48_trainednpt300K_240th,3.58090909,6.24340000,0.01369742,NaN,NaN
+OO,HSE06 SLHMC accepted,vasp6_slhmc_mace_fixed_hse06_32length,2.80095652,7.63820000,0.01087871,NaN,NaN
+OO,PBE-adapted MACE MD,mace_pimd_nvt_48_trainednpt300K_240th,2.78656250,6.38290000,0.00653165,NaN,NaN
+OO,HSE06-adapted MACE MD,mace_pimd_nvt_hse06_48_trainednpt300K_240th,2.77900552,6.86910000,0.00750002,NaN,NaN
+TiO,HSE06 SLHMC accepted,vasp6_slhmc_mace_fixed_hse06_32length,1.88324444,8.16160000,0.01432093,5.99989583,0.00010898
+TiO,PBE-adapted MACE MD,mace_pimd_nvt_48_trainednpt300K_240th,1.87358491,6.99540000,0.01222526,6.00000000,0.00000000
+TiO,HSE06-adapted MACE MD,mace_pimd_nvt_hse06_48_trainednpt300K_240th,1.87574074,6.85280000,0.01283294,5.99937500,0.00034324

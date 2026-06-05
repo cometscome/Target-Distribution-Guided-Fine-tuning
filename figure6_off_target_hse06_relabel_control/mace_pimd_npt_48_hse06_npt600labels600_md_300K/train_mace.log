@@ -1,0 +1,21 @@
+mace_libtorch_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_600K_1200/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_600K_1200/mace_libtorch.runtime
+mace_libtorch_device=cuda
+mace_libtorch_device_id=0
+mace_libtorch_device_assignment=fixed
+mace_libtorch_gpus_per_node=1
+mace_libtorch_r_max=-1.0
+2026-05-21 00:56:28 libtorch export started
+active_model=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_600K_1200/TiO2.model
+export_script=/home/nagai/pimd_mace/.venv-mace-test/lib/python3.10/site-packages/mace/cli/create_lammps_model.py
+mace_libtorch_model_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_600K_1200/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_600K_1200/mace_libtorch.runtime
+2026-05-21 00:56:34 libtorch export finished
+mace_libtorch_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_300K/mace_libtorch.pt
+mace_libtorch_runtime_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_pimd_npt_48_hse06_npt600labels600_md_300K/mace_libtorch.runtime
+mace_libtorch_device=cuda
+mace_libtorch_device_id=0
+mace_libtorch_device_assignment=fixed
+mace_libtorch_gpus_per_node=1
+mace_libtorch_r_max=-1.0
+2026-05-21 00:57:50 libtorch export skipped (up-to-date)

@@ -1,0 +1,12 @@
+mace:
+  foundation_model: mace_mp_0_small.model
+  device: cuda
+  default_dtype: float64
+  max_num_epochs: 50
+  patience: 10
+  scheduler_patience: 5
+  batch_size: 8
+  valid_batch_size: 8
+  energy_key: energy
+  forces_key: forces
+  E0s: average

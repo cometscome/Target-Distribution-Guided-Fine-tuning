@@ -1,0 +1,173 @@
+2026-05-15 18:50:58 step hse06_md_600: training started
+mace_train_options_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_train_options.yaml
+python=/home/nagai/pimd_mace/.venv-mace-test/bin/python
+training_device=cuda
+train_gpus_per_node=1
+visible_cuda_device_count=1
+mace_infer_options_file=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_infer_options.yaml
+foundation_model=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_mp_0_small.model
+active_model_target=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/TiO2.model
+train_frames=600 train_count=540 valid_count=60
+runtime_config=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_train.runtime.yaml
+train_command=/home/nagai/pimd_mace/.venv-mace-test/bin/python -m mace.cli.run_train --config /home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_train.runtime.yaml
+/home/nagai/pimd_mace/.venv-mace-test/lib/python3.10/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+2026-05-15 18:51:06.377 INFO: ===========VERIFYING SETTINGS===========
+2026-05-15 18:51:06.377 INFO: Stage Two is activated as start_stage_two was defined
+2026-05-15 18:51:06.377 WARNING: start_stage_two must be less than max_num_epochs, got 51 > 50
+2026-05-15 18:51:06.377 WARNING: Stage Two will not start, as start_stage_two > max_num_epochs
+2026-05-15 18:51:06.378 INFO: MACE version: 0.3.14
+2026-05-15 18:51:06.651 INFO: CUDA version: 12.8, CUDA device: 0
+/home/nagai/pimd_mace/.venv-mace-test/lib/python3.10/site-packages/mace/cli/run_train.py:152: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  model_foundation = torch.load(
+2026-05-15 18:51:07.089 INFO: Using foundation model /home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/mace_mp_0_small.model as initial checkpoint.
+2026-05-15 18:51:07.091 WARNING: Using multiheads finetuning with a foundation model that is not a Materials Project model, need to provied a path to a pretraining file with --pt_train_file.
+2026-05-15 18:51:07.091 INFO: ===========LOADING INPUT DATA===========
+2026-05-15 18:51:07.091 INFO: Using heads: ['Default']
+2026-05-15 18:51:07.092 INFO: Using the key specifications to parse data:
+2026-05-15 18:51:07.092 INFO: Default: KeySpecification(info_keys={'energy': 'energy', 'stress': 'REF_stress', 'virials': 'REF_virials', 'dipole': 'dipole', 'head': 'head', 'elec_temp': 'elec_temp', 'total_charge': 'total_charge', 'polarizability': 'polarizability', 'total_spin': 'total_spin'}, arrays_keys={'forces': 'forces', 'charges': 'REF_charges'})
+2026-05-15 18:51:07.092 INFO: =============    Processing head Default     ===========
+2026-05-15 18:51:07.463 WARNING: Since ASE version 3.23.0b1, using energy_key 'energy' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'energy' to 'REF_energy'. You need to use --energy_key='REF_energy' to specify the chosen key name.
+2026-05-15 18:51:07.500 WARNING: Since ASE version 3.23.0b1, using forces_key 'forces' is no longer safe when communicating between MACE and ASE. We recommend using a different key, rewriting 'forces' to 'REF_forces'. You need to use --forces_key='REF_forces' to specify the chosen key name.
+2026-05-15 18:51:07.557 INFO: Training set 1/1 [energy: 600, stress: 0, virials: 0, dipole components: 0, head: 600, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 600, charges: 0]
+2026-05-15 18:51:07.560 INFO: Total Training set [energy: 600, stress: 0, virials: 0, dipole components: 0, head: 600, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 600, charges: 0]
+2026-05-15 18:51:07.560 INFO: No validation set provided, splitting training data instead.
+2026-05-15 18:51:07.563 INFO: Using random 10% of training set for validation with indices saved in: ./valid_indices_123.txt
+2026-05-15 18:51:07.566 INFO: Random Split Training set [energy: 540, stress: 0, virials: 0, dipole components: 0, head: 540, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 540, charges: 0]
+2026-05-15 18:51:07.566 INFO: Random Split Validation set [energy: 60, stress: 0, virials: 0, dipole components: 0, head: 60, elec_temp: 0, total_charge: 0, polarizability: 0, total_spin: 0, forces: 60, charges: 0]
+2026-05-15 18:51:07.566 INFO: Total number of configurations: train=540, valid=60, tests=[],
+2026-05-15 18:51:07.571 INFO: Atomic Numbers used: [np.int64(8), np.int64(22)]
+2026-05-15 18:51:07.571 INFO: Isolated Atomic Energies (E0s) not in training file, using command line argument
+2026-05-15 18:51:07.571 INFO: Computing average Atomic Energies using least squares regression
+2026-05-15 18:51:07.574 INFO: Atomic Energies used (z: eV) for head Default: {8: -13.121218581724545, 22: -6.560609290862264}
+2026-05-15 18:51:07.574 INFO: Processing datasets for head 'Default'
+2026-05-15 18:51:09.070 INFO: Combining 1 list datasets for head 'Default'
+2026-05-15 18:51:09.234 INFO: Head 'Default' training dataset size: 540
+2026-05-15 18:51:09.234 INFO: Computing average number of neighbors
+2026-05-15 18:51:09.564 INFO: Average number of neighbors: 90.28163868159204
+2026-05-15 18:51:09.564 INFO: During training the following quantities will be reported: energy, forces
+2026-05-15 18:51:09.565 INFO: ===========MODEL DETAILS===========
+2026-05-15 18:51:09.822 INFO: Loading FOUNDATION model
+2026-05-15 18:51:09.823 INFO: Using filtered elements: [np.int64(8), np.int64(22)]
+2026-05-15 18:51:09.823 INFO: Model configuration extracted from foundation model
+2026-05-15 18:51:09.823 INFO: Using weighted loss function for fine-tuning
+2026-05-15 18:51:09.823 INFO: Message passing with hidden irreps 128x0e)
+2026-05-15 18:51:09.823 INFO: 2 layers, each with correlation order: 3 (body order: 4) and spherical harmonics up to: l=3
+2026-05-15 18:51:09.823 INFO: Radial cutoff: 6.0 A (total receptive field for each atom: 12.0 A)
+2026-05-15 18:51:09.823 INFO: Distance transform for radial basis functions: None
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+/usr/lib/python3.10/ast.py:418: UserWarning: The TorchScript type system doesn't support instance-level annotations on empty non-base types in `__init__`. Instead, either 1) use a type annotation in the class body, or 2) wrap the type in `torch.jit.Attribute`.
+  return visitor(node)
+2026-05-15 18:51:10.815 INFO: Total number of parameters: 362138
+2026-05-15 18:51:10.816 INFO: 
+2026-05-15 18:51:10.816 INFO: ===========OPTIMIZER INFORMATION===========
+2026-05-15 18:51:10.816 INFO: Using ADAM as parameter optimizer
+2026-05-15 18:51:10.816 INFO: Batch size: 8
+2026-05-15 18:51:10.816 INFO: Number of gradient updates: 3375
+2026-05-15 18:51:10.816 INFO: Learning rate: 0.01, weight decay: 5e-07
+2026-05-15 18:51:10.816 INFO: WeightedEnergyForcesLoss(energy_weight=1.000, forces_weight=100.000)
+2026-05-15 18:51:10.817 INFO: Using gradient clipping with tolerance=10.000
+2026-05-15 18:51:10.817 INFO: 
+2026-05-15 18:51:10.817 INFO: ===========TRAINING===========
+2026-05-15 18:51:10.817 INFO: Started training, reporting errors on validation set
+2026-05-15 18:51:10.817 INFO: Loss metrics on validation set
+2026-05-15 18:51:14.151 INFO: Initial: head: Default, loss=0.00353184, RMSE_E_per_atom=   11.88 meV, RMSE_F=   16.17 meV / A
+2026-05-15 18:51:23.925 INFO: Epoch 0: head: Default, loss=0.00421246, RMSE_E_per_atom=    0.91 meV, RMSE_F=   17.73 meV / A
+2026-05-15 18:51:30.354 INFO: Epoch 1: head: Default, loss=0.00358451, RMSE_E_per_atom=    0.19 meV, RMSE_F=   16.29 meV / A
+2026-05-15 18:51:36.740 INFO: Epoch 2: head: Default, loss=0.00290246, RMSE_E_per_atom=    2.13 meV, RMSE_F=   14.63 meV / A
+2026-05-15 18:51:42.866 INFO: Epoch 3: head: Default, loss=0.00289570, RMSE_E_per_atom=    0.77 meV, RMSE_F=   14.68 meV / A
+2026-05-15 18:51:49.238 INFO: Epoch 4: head: Default, loss=0.00321464, RMSE_E_per_atom=    2.92 meV, RMSE_F=   15.39 meV / A
+2026-05-15 18:51:55.468 INFO: Epoch 5: head: Default, loss=0.00273735, RMSE_E_per_atom=    0.56 meV, RMSE_F=   14.22 meV / A
+2026-05-15 18:52:01.856 INFO: Epoch 6: head: Default, loss=0.00414048, RMSE_E_per_atom=    2.94 meV, RMSE_F=   17.54 meV / A
+2026-05-15 18:52:08.282 INFO: Epoch 7: head: Default, loss=0.00915966, RMSE_E_per_atom=    0.88 meV, RMSE_F=   26.09 meV / A
+2026-05-15 18:52:14.552 INFO: Epoch 8: head: Default, loss=0.00406447, RMSE_E_per_atom=    3.34 meV, RMSE_F=   17.34 meV / A
+2026-05-15 18:52:20.990 INFO: Epoch 9: head: Default, loss=0.00314103, RMSE_E_per_atom=    1.76 meV, RMSE_F=   15.30 meV / A
+2026-05-15 18:52:27.407 INFO: Epoch 10: head: Default, loss=0.00320326, RMSE_E_per_atom=    3.53 meV, RMSE_F=   15.41 meV / A
+2026-05-15 18:52:33.678 INFO: Epoch 11: head: Default, loss=0.00314832, RMSE_E_per_atom=    1.91 meV, RMSE_F=   15.24 meV / A
+2026-05-15 18:52:40.027 INFO: Epoch 12: head: Default, loss=0.00237437, RMSE_E_per_atom=    0.40 meV, RMSE_F=   13.28 meV / A
+2026-05-15 18:52:46.381 INFO: Epoch 13: head: Default, loss=0.00251815, RMSE_E_per_atom=    0.18 meV, RMSE_F=   13.68 meV / A
+2026-05-15 18:52:52.755 INFO: Epoch 14: head: Default, loss=0.00267043, RMSE_E_per_atom=    1.19 meV, RMSE_F=   14.08 meV / A
+2026-05-15 18:52:59.142 INFO: Epoch 15: head: Default, loss=0.00224206, RMSE_E_per_atom=    0.68 meV, RMSE_F=   12.90 meV / A
+2026-05-15 18:53:05.494 INFO: Epoch 16: head: Default, loss=0.00246586, RMSE_E_per_atom=    1.09 meV, RMSE_F=   13.52 meV / A
+2026-05-15 18:53:11.849 INFO: Epoch 17: head: Default, loss=0.00308896, RMSE_E_per_atom=    1.17 meV, RMSE_F=   15.14 meV / A
+2026-05-15 18:53:18.181 INFO: Epoch 18: head: Default, loss=0.00218354, RMSE_E_per_atom=    3.49 meV, RMSE_F=   12.71 meV / A
+2026-05-15 18:53:24.638 INFO: Epoch 19: head: Default, loss=0.00317559, RMSE_E_per_atom=    1.45 meV, RMSE_F=   15.41 meV / A
+2026-05-15 18:53:30.785 INFO: Epoch 20: head: Default, loss=0.00247753, RMSE_E_per_atom=    0.21 meV, RMSE_F=   13.57 meV / A
+2026-05-15 18:53:37.057 INFO: Epoch 21: head: Default, loss=0.00288407, RMSE_E_per_atom=    1.15 meV, RMSE_F=   14.62 meV / A
+2026-05-15 18:53:43.383 INFO: Epoch 22: head: Default, loss=0.00244668, RMSE_E_per_atom=    0.36 meV, RMSE_F=   13.48 meV / A
+2026-05-15 18:53:49.687 INFO: Epoch 23: head: Default, loss=0.00302327, RMSE_E_per_atom=    2.05 meV, RMSE_F=   15.01 meV / A
+2026-05-15 18:53:55.850 INFO: Epoch 24: head: Default, loss=0.00323515, RMSE_E_per_atom=    2.06 meV, RMSE_F=   15.56 meV / A
+2026-05-15 18:54:02.187 INFO: Epoch 25: head: Default, loss=0.00232715, RMSE_E_per_atom=    1.24 meV, RMSE_F=   13.11 meV / A
+2026-05-15 18:54:08.576 INFO: Epoch 26: head: Default, loss=0.00212684, RMSE_E_per_atom=    0.78 meV, RMSE_F=   12.56 meV / A
+2026-05-15 18:54:14.888 INFO: Epoch 27: head: Default, loss=0.00244507, RMSE_E_per_atom=    1.50 meV, RMSE_F=   13.43 meV / A
+2026-05-15 18:54:21.304 INFO: Epoch 28: head: Default, loss=0.00220672, RMSE_E_per_atom=    0.93 meV, RMSE_F=   12.79 meV / A
+2026-05-15 18:54:27.770 INFO: Epoch 29: head: Default, loss=0.00289819, RMSE_E_per_atom=    1.84 meV, RMSE_F=   14.62 meV / A
+2026-05-15 18:54:34.219 INFO: Epoch 30: head: Default, loss=0.00200939, RMSE_E_per_atom=    1.57 meV, RMSE_F=   12.17 meV / A
+2026-05-15 18:54:40.791 INFO: Epoch 31: head: Default, loss=0.00196318, RMSE_E_per_atom=    0.65 meV, RMSE_F=   12.06 meV / A
+2026-05-15 18:54:47.264 INFO: Epoch 32: head: Default, loss=0.00210925, RMSE_E_per_atom=    1.39 meV, RMSE_F=   12.51 meV / A
+2026-05-15 18:54:53.631 INFO: Epoch 33: head: Default, loss=0.00253100, RMSE_E_per_atom=    0.81 meV, RMSE_F=   13.67 meV / A
+2026-05-15 18:55:00.012 INFO: Epoch 34: head: Default, loss=0.00303341, RMSE_E_per_atom=    1.84 meV, RMSE_F=   15.07 meV / A
+2026-05-15 18:55:06.363 INFO: Epoch 35: head: Default, loss=0.00204619, RMSE_E_per_atom=    0.74 meV, RMSE_F=   12.30 meV / A
+2026-05-15 18:55:12.725 INFO: Epoch 36: head: Default, loss=0.00231881, RMSE_E_per_atom=    0.68 meV, RMSE_F=   13.08 meV / A
+2026-05-15 18:55:19.095 INFO: Epoch 37: head: Default, loss=0.00234218, RMSE_E_per_atom=    1.16 meV, RMSE_F=   13.21 meV / A
+2026-05-15 18:55:25.233 INFO: Epoch 38: head: Default, loss=0.00192313, RMSE_E_per_atom=    2.01 meV, RMSE_F=   11.92 meV / A
+2026-05-15 18:55:31.649 INFO: Epoch 39: head: Default, loss=0.00216304, RMSE_E_per_atom=    0.33 meV, RMSE_F=   12.67 meV / A
+2026-05-15 18:55:38.003 INFO: Epoch 40: head: Default, loss=0.00206126, RMSE_E_per_atom=    2.60 meV, RMSE_F=   12.32 meV / A
+2026-05-15 18:55:44.076 INFO: Epoch 41: head: Default, loss=0.00204405, RMSE_E_per_atom=    0.42 meV, RMSE_F=   12.28 meV / A
+2026-05-15 18:55:50.475 INFO: Epoch 42: head: Default, loss=0.00187640, RMSE_E_per_atom=    0.83 meV, RMSE_F=   11.77 meV / A
+2026-05-15 18:55:56.860 INFO: Epoch 43: head: Default, loss=0.00220107, RMSE_E_per_atom=    0.95 meV, RMSE_F=   12.78 meV / A
+2026-05-15 18:56:02.955 INFO: Epoch 44: head: Default, loss=0.00203113, RMSE_E_per_atom=    0.89 meV, RMSE_F=   12.25 meV / A
+2026-05-15 18:56:09.337 INFO: Epoch 45: head: Default, loss=0.00196028, RMSE_E_per_atom=    0.14 meV, RMSE_F=   12.05 meV / A
+2026-05-15 18:56:15.543 INFO: Epoch 46: head: Default, loss=0.00184414, RMSE_E_per_atom=    0.20 meV, RMSE_F=   11.67 meV / A
+2026-05-15 18:56:21.809 INFO: Epoch 47: head: Default, loss=0.00175522, RMSE_E_per_atom=    1.11 meV, RMSE_F=   11.40 meV / A
+2026-05-15 18:56:28.198 INFO: Epoch 48: head: Default, loss=0.00210856, RMSE_E_per_atom=    0.36 meV, RMSE_F=   12.52 meV / A
+2026-05-15 18:56:34.418 INFO: Epoch 49: head: Default, loss=0.00193577, RMSE_E_per_atom=    2.49 meV, RMSE_F=   11.97 meV / A
+2026-05-15 18:56:34.418 INFO: Training complete
+2026-05-15 18:56:34.418 INFO: 
+2026-05-15 18:56:34.419 INFO: ===========RESULTS===========
+2026-05-15 18:56:34.423 INFO: Loading checkpoint: checkpoints/TiO2_step_hse06_md_600_run-123_epoch-47.pt
+/home/nagai/pimd_mace/.venv-mace-test/lib/python3.10/site-packages/mace/tools/checkpoint.py:187: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=checkpoint_info.path, map_location=device),
+2026-05-15 18:56:34.506 INFO: Loaded Stage one model from epoch 47 for evaluation
+2026-05-15 18:56:34.506 INFO: Saving model to checkpoints/TiO2_step_hse06_md_600_run-123.model
+2026-05-15 18:56:34.681 INFO: Compiling model, saving metadata to mace_results/models/TiO2_step_hse06_md_600_compiled.model
+2026-05-15 18:56:35.364 INFO: Computing metrics for training, validation, and test sets
+2026-05-15 18:56:35.365 INFO: Skipping evaluation for heads: ['pt_head']
+2026-05-15 18:56:35.366 INFO: Evaluating train_Default ...
+2026-05-15 18:56:38.243 INFO: Evaluating valid_Default ...
+2026-05-15 18:56:38.609 INFO: Error-table on TRAIN and VALID:
++---------------+---------------------+------------------+-------------------+
+|  config_type  | RMSE E / meV / atom | RMSE F / meV / A | relative F RMSE % |
++---------------+---------------------+------------------+-------------------+
+| train_Default |            1.1      |         10.8     |          1.71     |
+| valid_Default |            1.1      |         11.4     |          1.82     |
++---------------+---------------------+------------------+-------------------+
+2026-05-15 18:56:38.655 INFO: Done
+active_model=/home/nagai/pimd_mace/pimd/run/TiO2MPRelaxSet/mace_finetune_hse06_from_mace_md_48_600/TiO2.model
+2026-05-15 18:56:39 step hse06_md_600: training finished, model updated

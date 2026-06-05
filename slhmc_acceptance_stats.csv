@@ -1,0 +1,6 @@
+ensemble,functional,source_dir,final_cycle,final_moves,cumulative_acceptance
+NVT 300 K,PBE,vasp6_slhmc_mace_fast_128length,570,128,0.684210
+NVT 300 K,r2SCAN,vasp6_slhmc_mace_fast_r2scan_128length,570,128,0.735090
+NVT 300 K,HSE06,vasp6_slhmc_mace_fast_hse06_128length_2,570,128,0.747370
+NPT 600 K,PBE,vasp6_slhmc_mace_npt_fast_128length_600K,600,64,0.261670
+NPT 600 K,HSE06,vasp6_slhmc_mace_npt_fast_hse06_128length_600K,600,16,0.188330

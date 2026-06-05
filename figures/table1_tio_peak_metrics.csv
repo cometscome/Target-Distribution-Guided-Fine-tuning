@@ -1,0 +1,11 @@
+label,ensemble,dir,peak_r_A,peak_r_se_A,peak_r_se_legacy_A,coordination_mean,coordination_se
+Foundation MACE control,NVT 300 K,mace_pimd_nvt_0,1.94906921,0.00555925,0.00763573,5.99997222,0.00002613
+PBE-adapted MACE MD,NVT 300 K,mace_pimd_nvt_48_trainednpt300K_240th,1.87358491,0.01222526,0.01335745,6.00000000,0.00000000
+r^2SCAN-adapted MACE MD,NVT 300 K,mace_pimd_nvt_48_r2scan_trainednpt300K_240th,1.88735751,0.01454578,0.01533349,6.00000000,0.00000000
+HSE06-adapted MACE MD,NVT 300 K,mace_pimd_nvt_hse06_48_trainednpt300K_240th,1.87574074,0.01283294,0.01357189,5.99937500,0.00034324
+r^2SCAN SLHMC accepted-state reference,NVT 300 K,vasp6_slhmc_mace_fixed_r2scan_32length_2,1.89494286,0.02332214,0.02335560,5.99989583,0.00010774
+HSE06 SLHMC accepted-state reference,NVT 300 K,vasp6_slhmc_mace_fixed_hse06_32length,1.88324444,0.01432093,0.01473678,5.99989583,0.00010898
+PBE-adapted MACE MD,NPT ambient pressure,mace_pimd_npt_48_pbe_trainednpt600K_600th,1.87693548,0.01166156,0.01275164,5.97762500,0.00346269
+PBE SLHMC NPT reference,NPT ambient pressure,vasp6_slhmc_mace_npt_fixed_8length,1.95511171,0.00020667,0.00000000,5.98833333,0.00367172
+HSE06-adapted MACE MD,NPT ambient pressure,mace_pimd_npt_48_hse06_trainednpt600K_600th,1.87613208,0.00667899,0.00749760,5.99675000,0.00124012
+HSE06 SLHMC NPT reference,NPT ambient pressure,vasp6_slhmc_mace_npt_fixed_hse06_4length,1.95521888,0.00730587,0.00777585,6.00000000,0.00000000
